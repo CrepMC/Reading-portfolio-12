@@ -405,6 +405,9 @@ __ROOT__ .semester-grid {
   grid-template-columns: 1fr 1fr;
   gap: 24px;
 }
+__ROOT__ .semester-grid:has(> :only-child) {
+  grid-template-columns: 1fr;
+}
 __ROOT__ .semester-card {
   padding: 28px 30px;
   background: #e9ecdf;

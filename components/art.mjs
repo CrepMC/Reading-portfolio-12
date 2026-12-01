@@ -104,6 +104,6 @@ export function artwork(kind, label = "An illustrative reading motif") {
   }
   return `<svg class="motif" viewBox="0 0 420 360" role="img" aria-label="${esc(label)}"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${shape}</g></svg>`;
 }
-export function coverArt() {
-  return `<div class="cover-art"><div class="cover-orbit" aria-hidden="true"></div><div class="book-object"><div class="book-spine" aria-hidden="true"></div><div class="book-face"><div class="book-kicker">NOTES ON READING<br>& THE WORLD AROUND US</div><div class="book-title">A world<br>between<br><em>the lines.</em></div>${artwork("book", "Original line illustration of an open book and a leaf")}<div class="book-footer">A READING COLLECTION <span>VOL. 01</span></div></div></div><span class="art-caption">FIFTEEN TEXTS. MANY WAYS TO SEE.</span></div>`;
+export function coverArt(readingCount) {
+  return `<div class="cover-art"><div class="cover-orbit" aria-hidden="true"></div><div class="book-object"><div class="book-spine" aria-hidden="true"></div><div class="book-face"><div class="book-kicker">NOTES ON READING<br>& THE WORLD AROUND US</div><div class="book-title">A world<br>between<br><em>the lines.</em></div>${artwork("book", "Original line illustration of an open book and a leaf")}<div class="book-footer">A READING COLLECTION <span>VOL. 01</span></div></div></div><span class="art-caption">${readingCount} TEXTS. MANY WAYS TO SEE.</span></div>`;
 }

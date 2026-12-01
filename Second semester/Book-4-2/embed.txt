@@ -406,6 +406,9 @@ html:has(#rp-book-4-2) {
   grid-template-columns: 1fr 1fr;
   gap: 24px;
 }
+#rp-book-4-2 .semester-grid:has(> :only-child) {
+  grid-template-columns: 1fr;
+}
 #rp-book-4-2 .semester-card {
   padding: 28px 30px;
   background: #e9ecdf;
@@ -1784,7 +1787,7 @@ html:has(#rp-book-4-2) {
 }
 
 </style>
-<div id="rp-book-4-2" data-page="Book-4-2" style="--accent:#526d80">
+<div id="rp-book-4-2" data-page="Book-4-2">
   <div class="shell">
     <a class="skip-link" href="#rp-book-4-2-main">Skip to content</a>
   <header class="masthead">
@@ -1792,100 +1795,14 @@ html:has(#rp-book-4-2) {
     <path d="M3 4h34v38H3z" fill="none" stroke="currentColor"/>
     <path d="M9 12q6-3 11 0 5-3 11 0v22q-6-3-11 0-5-3-11 0zM20 12v22M12 18h5M23 18h5M12 23h5M23 23h5" fill="none" stroke="currentColor"/>
   </svg><span>Between<br>the Lines.</span></span>
-    <nav aria-label="Portfolio"><span class="route-text " >Home</span><span class="route-text " >First semester</span><span class="route-text " >Second semester</span></nav>
+    <nav aria-label="Portfolio"><span class="route-text " >Home</span><span class="route-text " >First semester</span></nav>
     <div class="edition">A GRADE 12 READING PORTFOLIO<br>12E4 · 2026—2027</div>
   </header>
-    <main id="rp-book-4-2-main">
-    <div class="breadcrumb"><span class="route-text " >Home</span><span>/</span><span class="route-text " >Second semester</span><span>/</span><span>Book-4-2</span></div>
-    <header class="reading-hero">
-    <div>
-      <span class="eyebrow">READING 12 / 15 &nbsp; · &nbsp; Travel &amp; belonging</span>
-      <h1>Excerpt from &quot;Roughing It&quot;: Lost in the Snow</h1>
-      <p class="byline">Mark Twain &nbsp; / &nbsp; 1872 &nbsp; / &nbsp; Humorous travel narrative · excerpt</p>
-      <p class="hero-question">When does confidence become a dangerous substitute for evidence?</p>
-    </div>
-    <figure class="hero-visual">
-      <div class="visual-header"><span>BETWEEN THE LINES</span><span>12</span></div>
-      <svg class="motif" viewBox="0 0 420 360" role="img" aria-label="Illustrative motif for Following our own tracks"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M69 224q-8-174 141-164t108 170-185 34q-58-28-40-82t127-27" stroke-dasharray="6 10"/><path d="M65 74h20M75 64v20M68 67l14 14M68 81l14-14"/><path d="M327 67h20M337 57v20M330 60l14 14M330 74l14-14"/><path d="M207 291h20M217 281v20M210 284l14 14M210 298l14-14"/><path d="M326 310h20M336 300v20M329 303l14 14M329 317l14-14"/><path d="M34 285h20M44 275v20M37 278l14 14M37 292l14-14"/><path d="M259 188h20M269 178v20M262 181l14 14M262 195l14-14"/><path d="M152 177l58-46 58 46v82H152zM194 259v-49h32v49"/></g></svg>
-      <figcaption>Following our own tracks<small>AN ILLUSTRATIVE READING MOTIF</small></figcaption>
-    </figure>
-  </header>
-    <div class="reading-layout">
-      <nav class="contents" aria-label="On this reading page"><span class="eyebrow">CONTENTS</span><a href="#rp-book-4-2-summary"><span>01</span>What I read</a><a href="#rp-book-4-2-evidence"><span>02</span>Evidence &amp; analysis</a><a href="#rp-book-4-2-lab"><span>03</span>Explore the idea</a><a href="#rp-book-4-2-vocabulary"><span>04</span>Words to keep</a><a href="#rp-book-4-2-reflection"><span>05</span>My response</a><a href="#rp-book-4-2-source"><span>06</span>Source &amp; connections</a></nav>
-      <div class="reading-body"><section class="reading-section" id="rp-book-4-2-summary" aria-labelledby="rp-book-4-2-summary-title">
-    <div class="section-title"><span>01</span><h2 id="rp-book-4-2-summary-title">What I read</h2></div>
-    <p class="summary-text">Twain’s travelers enter heavy snow trusting Ollendorff’s supposed instinct for direction. Fresh tracks seem to confirm their progress until they discover that they have been following their own circular route. They later follow a stagecoach, but its tracks disappear and rows of buried shrubs imitate roads. Their attempt to make a fire fails spectacularly, and the horses wander away. Exaggeration, ironic reversals and misplaced confidence create humor, while cold, darkness and the disappearance of another traveler keep real danger present. The excerpt repeatedly exposes the gap between what the group believes and what its observations actually establish.</p>
-      <aside class="reading-focus"><span class="eyebrow">READING FOCUS</span><p>Track obstacles in sequence: hidden roads, poor visibility, a circular route, disappearing tracks, misleading shrubs, cold, a failed fire and lost horses.</p></aside>
-  </section><section class="reading-section" id="rp-book-4-2-evidence" aria-labelledby="rp-book-4-2-evidence-title">
-    <div class="section-title"><span>02</span><h2 id="rp-book-4-2-evidence-title">Evidence &amp; analysis</h2></div>
-    <article class="evidence-item">
-    <span class="label-word">CLAIM</span><h3>The travelers mistake repetition for progress.</h3>
-    <p><span class="label-word">EVIDENCE · PARAPHRASED</span>Increasingly fresh tracks are interpreted as evidence that another party is nearby.</p>
-    <p class="explain"><span class="label-word">WHY IT MATTERS</span>The later recognition that the tracks are their own turns earlier confidence into dramatic irony.</p>
-  </article><article class="evidence-item">
-    <span class="label-word">CLAIM</span><h3>Humor does not erase danger.</h3>
-    <p><span class="label-word">EVIDENCE · PARAPHRASED</span>The comic argument about direction sits beside the narrator’s account of the Swede’s disappearance.</p>
-    <p class="explain"><span class="label-word">WHY IT MATTERS</span>The narrator’s inferred fate for the Swede darkens the mood and raises the stakes; it is not an eyewitness report of his death.</p>
-  </article><article class="evidence-item">
-    <span class="label-word">CLAIM</span><h3>Book knowledge is tested against experience.</h3>
-    <p><span class="label-word">EVIDENCE · PARAPHRASED</span>The group trusts a method of making fire it has only read about, then scatters the twigs.</p>
-    <p class="explain"><span class="label-word">WHY IT MATTERS</span>The exaggerated failure satirizes unquestioned confidence, including the narrator’s own mistakes.</p>
-  </article>
-  </section><section class="reading-section" id="rp-book-4-2-lab" aria-labelledby="rp-book-4-2-lab-title">
-    <div class="section-title"><span>03</span><h2 id="rp-book-4-2-lab-title">Explore the idea</h2></div>
-    <div class="lab">
-      <span class="eyebrow">Sequence &amp; schematic</span><h3>The route that went nowhere</h3><div class="snow-map"><svg viewBox="0 0 500 180" role="img" aria-label="An illustrative loop returning near the inn, followed by a route whose tracks fade"><path d="M90 100C80 10 245 10 245 95S95 175 90 100M245 95Q310 40 390 85" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="5 6"/><path d="M390 85l60 25" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="1 12"/><circle cx="90" cy="100" r="7" fill="currentColor"/><text x="26" y="145">NEAR THE INN</text><text x="132" y="93">THE LOOP</text><text x="330" y="145">FADING TRACKS</text></svg></div><p class="caption">Illustrative schematic only. No scale, compass direction or geographical reconstruction is claimed.</p><p>Put the four major episodes in their narrative order.</p><div data-sort="snow-order">
-    <div class="sort-list"><div class="sort-row">
-    <label for="snow-order-0">The fire fails and the horses are lost</label>
-    <select id="snow-order-0" data-answer="3" data-why="The final attempt follows their decision to stop and camp."><option value="">Choose a category</option><option value="0">1 · First</option><option value="1">2 · Second</option><option value="2">3 · Third</option><option value="3">4 · Last</option></select>
-    <p class="sort-feedback" aria-live="polite"></p>
-  </div><div class="sort-row">
-    <label for="snow-order-1">Ollendorff promises reliable direction</label>
-    <select id="snow-order-1" data-answer="0" data-why="The opening establishes confidence in his instinct."><option value="">Choose a category</option><option value="0">1 · First</option><option value="1">2 · Second</option><option value="2">3 · Third</option><option value="3">4 · Last</option></select>
-    <p class="sort-feedback" aria-live="polite"></p>
-  </div><div class="sort-row">
-    <label for="snow-order-2">Stagecoach tracks disappear into misleading shrub rows</label>
-    <select id="snow-order-2" data-answer="2" data-why="This is the second loss of direction, after the circular route."><option value="">Choose a category</option><option value="0">1 · First</option><option value="1">2 · Second</option><option value="2">3 · Third</option><option value="3">4 · Last</option></select>
-    <p class="sort-feedback" aria-live="polite"></p>
-  </div><div class="sort-row">
-    <label for="snow-order-3">The travelers recognize their own tracks</label>
-    <select id="snow-order-3" data-answer="1" data-why="They discover the loop before following the stagecoach."><option value="">Choose a category</option><option value="0">1 · First</option><option value="1">2 · Second</option><option value="2">3 · Third</option><option value="3">4 · Last</option></select>
-    <p class="sort-feedback" aria-live="polite"></p>
-  </div></div>
-    <div class="action-row enhanced-only">
-      <button type="button" class="solid" data-check-sort>Check the categories</button>
-      <button type="button" data-reset-sort>Try again</button>
-    </div>
-    <p class="feedback" data-sort-status aria-live="polite"></p>
-  </div><details class="evidence-note"><summary>Reference key &amp; reasoning</summary><p>The fire fails and the horses are lost: 4 · Last. The final attempt follows their decision to stop and camp. Ollendorff promises reliable direction: 1 · First. The opening establishes confidence in his instinct. Stagecoach tracks disappear into misleading shrub rows: 3 · Third. This is the second loss of direction, after the circular route. The travelers recognize their own tracks: 2 · Second. They discover the loop before following the stagecoach.</p></details>
-      <noscript><p class="caption">Interactive controls need JavaScript. All explanations and reference keys remain available on this page.</p></noscript>
-    </div>
-  </section><section class="reading-section" id="rp-book-4-2-vocabulary" aria-labelledby="rp-book-4-2-vocabulary-title">
-    <div class="section-title"><span>04</span><h2 id="rp-book-4-2-vocabulary-title">Words to keep</h2></div>
-    <p class="section-intro">Open a word to reveal its meaning and an original example. Each word appears in the supplied reading.</p>
-      <div class="vocab-grid"><details class="vocab-card">
-    <summary>dubious</summary><p>Doubtful or unreliable.</p><p class="example">The group’s route becomes dubious in the snow.</p>
-  </details><details class="vocab-card">
-    <summary>treacherous</summary><p>Dangerous in a way that can deceive.</p><p class="example">The familiar-looking tracks become a treacherous guide.</p>
-  </details><details class="vocab-card">
-    <summary>placid</summary><p>Calm or undisturbed.</p><p class="example">Twain contrasts placid comfort with sudden alarm.</p>
-  </details><details class="vocab-card">
-    <summary>consternation</summary><p>Dismay or alarm at something unexpected.</p><p class="example">The loss of the road fills the travelers with consternation.</p>
-  </details></div>
-  </section><section class="reading-section" id="rp-book-4-2-reflection" aria-labelledby="rp-book-4-2-reflection-title">
-    <div class="section-title"><span>05</span><h2 id="rp-book-4-2-reflection-title">My response</h2></div>
-    <div class="written-response"><p>The travelers read fresh tracks as evidence that someone else is ahead. That is believable at first, which makes the discovery that they have been following their own tracks funnier. Looking back, the fading landmarks and snow-covered road give them very little evidence about where they are. I like how Twain lets the same tracks support two stories. The difference comes from whether the travelers are willing to test what they assumed when they first saw them.</p></div>
-  </section><section class="reading-section" id="rp-book-4-2-source" aria-labelledby="rp-book-4-2-source-title">
-    <div class="section-title"><span>06</span><h2 id="rp-book-4-2-source-title">Source &amp; connections</h2></div>
-    <p class="source-copy">Mark Twain, Roughing It, 1872. The supplied “Lost in the Snow” excerpt is in the public domain. The journey diagram is schematic, not a geographical reconstruction.</p>
-      <p class="source-copy">Summaries, analysis, examples and reflections are original study notes based on the supplied text.</p>
-      <div class="related-links"><span class="route-text " >Book-3-2 · A city from another angle ↗</span><span class="route-text " >Book-5-2 · The geography of belonging ↗</span></div>
-  </section></div>
-    </div>
-    <nav class="page-turn" aria-label="Previous and next reading">
-      <div><span class="eyebrow">PREVIOUS READING</span><span class="route-text " >← A city from another angle</span></div>
-      <div><span class="eyebrow">NEXT READING</span><span class="route-text " >The geography of belonging →</span></div>
-    </nav>
+    <main id="rp-book-4-2-main" data-page-hidden>
+    <section class="semester-hero"><div><h1>Page unavailable</h1>
+      <p>This part of the portfolio is currently hidden.</p>
+      <div class="cover-actions"><p>Use the site menu to return to Home.</p></div>
+    </div></section>
   </main>
     <footer class="site-footer">
     <div class="footer-grid">

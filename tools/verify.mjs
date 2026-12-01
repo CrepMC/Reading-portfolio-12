@@ -2,7 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
 import { fileURLToPath, pathToFileURL } from "node:url";
-import { readings } from "./readings.mjs";
+import { readings, visibleReadings } from "./readings.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const modules =
@@ -28,6 +28,7 @@ const results = {
   checks: [],
   failures: [],
   pageCount: pages.length,
+  visibleReadingCount: visibleReadings.length,
   viewports: [1440, 768, 360],
   browser: "Chromium (installed Google Chrome)",
   actualGoogleSites: false,
@@ -70,6 +71,17 @@ for (const file of pages) {
       onParseError: (error) => embedErrors.push(error.code),
     }),
   );
+  const hidden = file.startsWith("Second semester/");
+  for (const tree of [nodes, embedded]) {
+    check(!tree.some(node => node.tagName === "a" && decodeURIComponent(attr(node, "href") || "").includes("Second semester/")), `${file}: no link to hidden semester`);
+    check(!tree.some(node => attr(node, "data-semester") === "2" || attr(node, "data-filter-semester") === "2"), `${file}: no hidden semester in catalog or filters`);
+    check(getClass(tree, "written-response").length === (hidden ? 0 : file.includes("Book-") ? 1 : 0), `${file}: hidden reading content is omitted`);
+    if (hidden) {
+      check(tree.some(node => attr(node, "data-page-hidden") !== undefined), `${file}: hidden route has an unavailable page`);
+      check(!tree.some(node => ["summary-text", "evidence-item", "vocab-card"].some(name => (attr(node, "class") || "").split(" ").includes(name))), `${file}: hidden route has no article content`);
+    }
+  }
+  if (hidden) check(nodes.some(node => node.tagName === "meta" && attr(node, "name") === "robots" && attr(node, "content") === "noindex"), `${file}: hidden route is excluded from indexing`);
   check(!errors.length, `${file}: HTML parse errors ${errors}`);
   check(!embedErrors.length, `${file}: embed parse errors ${embedErrors}`);
   check(
@@ -216,8 +228,8 @@ page.on("request", (request) => {
 const homePath = path.join(root, "index.html");
 await page.goto(pathToFileURL(homePath).href);
 check(
-  (await page.locator("[data-reading-row]").count()) === readings.length,
-  "Root entry: opens offline with all readings",
+  (await page.locator("[data-reading-row]").count()) === visibleReadings.length,
+  "Root entry: opens offline with visible readings",
 );
 for (const width of results.viewports) {
   await page.setViewportSize({ width, height: 1000 });
@@ -233,14 +245,14 @@ for (const width of results.viewports) {
     `Root entry: no horizontal overflow at ${width}px`,
   );
 }
-await page.locator("input[data-search]").fill("tet");
+await page.locator("input[data-search]").fill("Food Deserts");
 check(
   (await page.locator("[data-reading-row]:visible").count()) === 1,
   "Root entry: search filters the catalog",
 );
 await page.locator("[data-reading-row]:visible h3 a").click();
 check(
-  page.url() === `${base}/Second%20semester/Book-7-2/index.html`,
+  page.url() === `${base}/First%20semester/Book-8-1/index.html`,
   "Root entry: opens a reading by a relative URL",
 );
 await page.getByRole("link", { name: "Home", exact: true }).first().click();
@@ -288,15 +300,16 @@ for (const width of results.viewports) {
 }
 await page.setViewportSize({ width: 1440, height: 1000 });
 await page.goto(`${base}/Home/index.html`);
-await page.locator('[data-filter-semester="1"]').click();
 check(
   (await page.locator("[data-reading-row]:visible").count()) === 8,
-  "Home: first semester filter",
+  "Home: only the eight first semester readings are present",
 );
+check(await page.locator('[data-filter-semester="2"], [data-semester="2"]').count() === 0, "Home: semester two cannot be selected or revealed");
+check((await page.locator('.stat strong').allTextContents()).join(',') === '08,01,03', "Home: counts reflect only the visible collection");
 await page.locator("select[data-theme]").selectOption("Technology & society");
 check(
   (await page.locator("[data-reading-row]:visible").count()) === 3,
-  "Home: theme and semester combined",
+  "Home: visible theme filter",
 );
 await page.locator("input[data-search]").fill("TikTok");
 check(
@@ -307,12 +320,11 @@ await page.locator("input[data-search]").fill("not-a-reading-title");
 check(await page.locator("[data-empty]").isVisible(), "Home: empty state");
 await page.locator("input[data-search]").fill("tet");
 await page.locator("select[data-theme]").selectOption("all");
-await page.locator('[data-filter-semester="all"]').click();
 check(
-  (await page.locator("[data-reading-row]:visible").count()) === 1,
-  "Home: accent-insensitive Tết search",
+  (await page.locator("[data-reading-row]:visible").count()) === 0,
+  "Home: search cannot reveal hidden Tết reading",
 );
-for (const sem of ["First", "Second"]) {
+for (const sem of ["First"]) {
   await page.goto(`${base}/${sem}%20semester/index.html`);
   await page.locator("input[data-search]").fill("zzzz");
   check(
@@ -321,10 +333,10 @@ for (const sem of ["First", "Second"]) {
   );
 }
 results.checks.push(
-  "Home combined search/semester/theme filters, empty state, diacritic search, both semester searches",
+  "Home search and theme filters show only semester one; hidden readings, filters, links and statistics are omitted",
 );
 
-for (const r of readings) {
+for (const r of visibleReadings) {
   await page.goto(
     `${base}/${r.path.split("/").map(encodeURIComponent).join("/")}`,
   );
@@ -420,8 +432,15 @@ for (const r of readings) {
   }
 }
 results.checks.push(
-  "All 15 written responses, shared footers, vocabulary decks and existing interactive learning activities",
+  "All eight visible written responses, shared footers, vocabulary decks and existing interactive learning activities",
 );
+
+for (const file of pages.filter(file => file.startsWith("Second semester/"))) {
+  await page.goto(`${base}/${file.split("/").map(encodeURIComponent).join("/")}`);
+  check(await page.locator("[data-page-hidden]").isVisible(), `${file}: direct URL shows an unavailable page`);
+  check(await page.locator(".summary-text, .lab, .written-response, .vocab-card").count() === 0, `${file}: direct URL hides all reading sections`);
+}
+results.checks.push("All eight hidden semester routes show unavailable pages with no article content");
 
 // Animation regressions: reversals must finish in the last requested state.
 await page.goto(`${base}/First%20semester/Book-1-1/index.html`);
@@ -561,7 +580,7 @@ for (const file of pages) {
     externalFooterLinks.every((href) => footerLinks.includes(href)),
     `${file}: sandbox footer links`,
   );
-  const r = readings.find((r) => r.path === file);
+  const r = visibleReadings.find((r) => r.path === file);
   if (r) {
     check(
       (await frame.locator(".written-response").innerText()) === r.reflection,
@@ -589,7 +608,7 @@ for (const file of pages) {
     `${base}/${file.split("/").map(encodeURIComponent).join("/")}`,
   );
   check(await plain.locator("h1").isVisible(), `${file}: no-JS heading`);
-  if (file.includes("Book-")) {
+  if (visibleReadings.some(reading => reading.path === file)) {
     check(
       await plain.locator(".summary-text").isVisible(),
       `${file}: no-JS summary`,
@@ -621,7 +640,7 @@ check(
 await page.emulateMedia({ reducedMotion: "reduce" });
 check(
   (await page
-    .locator("button")
+    .locator(".cta")
     .first()
     .evaluate((el) => getComputedStyle(el).transitionDuration)) === "0s",
   "Reduced motion removes transitions",

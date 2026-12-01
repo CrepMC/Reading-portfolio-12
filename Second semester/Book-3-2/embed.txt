@@ -406,6 +406,9 @@ html:has(#rp-book-3-2) {
   grid-template-columns: 1fr 1fr;
   gap: 24px;
 }
+#rp-book-3-2 .semester-grid:has(> :only-child) {
+  grid-template-columns: 1fr;
+}
 #rp-book-3-2 .semester-card {
   padding: 28px 30px;
   background: #e9ecdf;
@@ -1784,7 +1787,7 @@ html:has(#rp-book-3-2) {
 }
 
 </style>
-<div id="rp-book-3-2" data-page="Book-3-2" style="--accent:#716174">
+<div id="rp-book-3-2" data-page="Book-3-2">
   <div class="shell">
     <a class="skip-link" href="#rp-book-3-2-main">Skip to content</a>
   <header class="masthead">
@@ -1792,89 +1795,14 @@ html:has(#rp-book-3-2) {
     <path d="M3 4h34v38H3z" fill="none" stroke="currentColor"/>
     <path d="M9 12q6-3 11 0 5-3 11 0v22q-6-3-11 0-5-3-11 0zM20 12v22M12 18h5M23 18h5M12 23h5M23 23h5" fill="none" stroke="currentColor"/>
   </svg><span>Between<br>the Lines.</span></span>
-    <nav aria-label="Portfolio"><span class="route-text " >Home</span><span class="route-text " >First semester</span><span class="route-text " >Second semester</span></nav>
+    <nav aria-label="Portfolio"><span class="route-text " >Home</span><span class="route-text " >First semester</span></nav>
     <div class="edition">A GRADE 12 READING PORTFOLIO<br>12E4 · 2026—2027</div>
   </header>
-    <main id="rp-book-3-2-main">
-    <div class="breadcrumb"><span class="route-text " >Home</span><span>/</span><span class="route-text " >Second semester</span><span>/</span><span>Book-3-2</span></div>
-    <header class="reading-hero">
-    <div>
-      <span class="eyebrow">READING 11 / 15 &nbsp; · &nbsp; Justice &amp; accessibility</span>
-      <h1>Crowd</h1>
-      <p class="byline">Dax Everitt &nbsp; / &nbsp; 2019 &nbsp; / &nbsp; Literary vignette</p>
-      <p class="hero-question">Who creates the barriers in an ordinary commute?</p>
-    </div>
-    <figure class="hero-visual">
-      <div class="visual-header"><span>BETWEEN THE LINES</span><span>11</span></div>
-      <svg class="motif" viewBox="0 0 420 360" role="img" aria-label="Illustrative motif for A city from another angle"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M66 96h124v76h126v111H96" stroke-dasharray="8 9"/><circle cx="66" cy="96" r="17" fill="var(--paper)"/><circle cx="190" cy="172" r="17" fill="var(--paper)"/><circle cx="316" cy="283" r="17" fill="var(--paper)"/><path d="M76 261h40v44H76zM240 61h85v105h-85zM253 80h59M253 100h59M253 120h59"/></g></svg>
-      <figcaption>A city from another angle<small>AN ILLUSTRATIVE READING MOTIF</small></figcaption>
-    </figure>
-  </header>
-    <div class="reading-layout">
-      <nav class="contents" aria-label="On this reading page"><span class="eyebrow">CONTENTS</span><a href="#rp-book-3-2-summary"><span>01</span>What I read</a><a href="#rp-book-3-2-evidence"><span>02</span>Evidence &amp; analysis</a><a href="#rp-book-3-2-lab"><span>03</span>Explore the idea</a><a href="#rp-book-3-2-vocabulary"><span>04</span>Words to keep</a><a href="#rp-book-3-2-reflection"><span>05</span>My response</a><a href="#rp-book-3-2-source"><span>06</span>Source &amp; connections</a></nav>
-      <div class="reading-body"><section class="reading-section" id="rp-book-3-2-summary" aria-labelledby="rp-book-3-2-summary-title">
-    <div class="section-title"><span>01</span><h2 id="rp-book-3-2-summary-title">What I read</h2></div>
-    <p class="summary-text">The vignette follows Alex, a powered-wheelchair user, on their commute to work. Crowds, blocked gates, a delayed boarding ramp and luggage in the wheelchair space turn an ordinary journey into repeated negotiations. Alex’s practiced movements reveal competence, while the reactions of others reveal assumptions and disregard. Their patience gradually gives way to more direct action. Close attention to Alex’s perspective and dryly ironic narration exposes the difference between being treated as helpless and navigating barriers created by other people. The ending preserves their agency as they leave the station determined to reach work on time.</p>
-      <aside class="reading-focus"><span class="eyebrow">READING FOCUS</span><p>Track Alex’s responses: practiced navigation, polite requests, frustration, refusal of patronizing attention and increasingly direct action. Use they/them pronouns for Alex.</p></aside>
-  </section><section class="reading-section" id="rp-book-3-2-evidence" aria-labelledby="rp-book-3-2-evidence-title">
-    <div class="section-title"><span>02</span><h2 id="rp-book-3-2-evidence-title">Evidence &amp; analysis</h2></div>
-    <article class="evidence-item">
-    <span class="label-word">CLAIM</span><h3>Alex’s competence challenges other people’s assumptions.</h3>
-    <p><span class="label-word">EVIDENCE · PARAPHRASED</span>They steer and handle a ticket one-handed, yet a stranger questions whether they need a carer.</p>
-    <p class="explain"><span class="label-word">WHY IT MATTERS</span>The contrast directs criticism at the stranger’s assumptions rather than Alex’s ability.</p>
-  </article><article class="evidence-item">
-    <span class="label-word">CLAIM</span><h3>Repeated barriers accumulate pressure.</h3>
-    <p><span class="label-word">EVIDENCE · PARAPHRASED</span>The blocked gate, missing ramp and occupied wheelchair space delay the same journey.</p>
-    <p class="explain"><span class="label-word">WHY IT MATTERS</span>The sequence shows that access depends on everyday behavior and reliable assistance, not merely the existence of facilities.</p>
-  </article><article class="evidence-item">
-    <span class="label-word">CLAIM</span><h3>The final gate echoes the first.</h3>
-    <p><span class="label-word">EVIDENCE · PARAPHRASED</span>Alex first asks for a bicycle to be moved; later they move a suitcase aside.</p>
-    <p class="explain"><span class="label-word">WHY IT MATTERS</span>This structural echo makes their rising frustration and determination visible through action.</p>
-  </article>
-  </section><section class="reading-section" id="rp-book-3-2-lab" aria-labelledby="rp-book-3-2-lab-title">
-    <div class="section-title"><span>03</span><h2 id="rp-book-3-2-lab-title">Explore the idea</h2></div>
-    <div class="lab">
-      <span class="eyebrow">Perspective journey</span><h3>Read the commute through Alex’s eyes</h3><div class="journey-line" aria-hidden="true">Street <span>→</span> Gate <span>→</span> Ramp <span>→</span> Train</div><div class="explorer" data-explorer="commute moments">
-    <div class="choice-strip enhanced-only" role="group" aria-label="Explore commute moments"><button type="button" data-choice="0" aria-pressed="true">Street</button><button type="button" data-choice="1" aria-pressed="false">Gate</button><button type="button" data-choice="2" aria-pressed="false">Ramp</button><button type="button" data-choice="3" aria-pressed="false">Train</button></div>
-    <div class="panels"><article class="lab-panel" data-panel="0">
-    <span class="eyebrow">Perspective 01</span><h3>Street</h3><p>Obstacle: uneven paving, crowds and objects at face level. Response: Alex draws on knowledge of the route and practiced control of the chair. The narration emphasizes skill rather than helplessness.</p>
-  </article><article class="lab-panel" data-panel="1">
-    <span class="eyebrow">Perspective 02</span><h3>Gate</h3><p>Obstacle: a bicycle blocks the only wide gate. Response: Alex asks politely and restrains their frustration when told to wait. Access exists in theory but is obstructed in practice.</p>
-  </article><article class="lab-panel" data-panel="2">
-    <span class="eyebrow">Perspective 03</span><h3>Ramp</h3><p>Obstacle: the attendant arrives too late for the first train. Response: Alex waits and is soaked by rain. Their extra planning cannot compensate for every failure of assistance.</p>
-  </article><article class="lab-panel" data-panel="3">
-    <span class="eyebrow">Perspective 04</span><h3>Train</h3><p>Obstacle: luggage occupies the wheelchair space and a stranger offers patronizing attention. Response: Alex claims the space and ends the interaction. Their actions protect both access and autonomy.</p>
-  </article></div>
-    <p class="sr-only" data-explorer-status aria-live="polite"></p>
-  </div><p class="caption">A close-reading journey, not a simulation of disability. The text centers Alex’s agency; no points are awarded for overcoming barriers.</p>
-      <noscript><p class="caption">Interactive controls need JavaScript. All explanations and reference keys remain available on this page.</p></noscript>
-    </div>
-  </section><section class="reading-section" id="rp-book-3-2-vocabulary" aria-labelledby="rp-book-3-2-vocabulary-title">
-    <div class="section-title"><span>04</span><h2 id="rp-book-3-2-vocabulary-title">Words to keep</h2></div>
-    <p class="section-intro">Open a word to reveal its meaning and an original example. Each word appears in the supplied reading.</p>
-      <div class="vocab-grid"><details class="vocab-card">
-    <summary>jostled</summary><p>Pushed or bumped roughly in a crowd.</p><p class="example">The opening memory describes a child being jostled.</p>
-  </details><details class="vocab-card">
-    <summary>throng</summary><p>A large, closely packed crowd.</p><p class="example">The throng makes the station entrance difficult to navigate.</p>
-  </details><details class="vocab-card">
-    <summary>exceptional</summary><p>Unusual rather than typical.</p><p class="example">The missing ramp is not presented as an exceptional problem.</p>
-  </details><details class="vocab-card">
-    <summary>barge</summary><p>To move forcefully past or into something.</p><p class="example">Commuters barge past before Alex can use the ramp.</p>
-  </details></div>
-  </section><section class="reading-section" id="rp-book-3-2-reflection" aria-labelledby="rp-book-3-2-reflection-title">
-    <div class="section-title"><span>05</span><h2 id="rp-book-3-2-reflection-title">My response</h2></div>
-    <div class="written-response"><p>The railway scene made me think about how easily an offer of help can become a decision made on someone else’s behalf. Alex knows the route and has to keep explaining what they need while other people cause delays. A respectful response would start by asking whether they want help and listening to their answer. The station has its own responsibility too. A dependable boarding process would give Alex more control over an ordinary trip to work.</p></div>
-  </section><section class="reading-section" id="rp-book-3-2-source" aria-labelledby="rp-book-3-2-source-title">
-    <div class="section-title"><span>06</span><h2 id="rp-book-3-2-source-title">Source &amp; connections</h2></div>
-    <p class="source-copy">Dax Everitt, “Crowd,” Sisters of Frida, 2019. Used by permission of the author in the supplied compilation; all rights reserved. Alex is referred to with they/them pronouns.</p>
-      <p class="source-copy">Summaries, analysis, examples and reflections are original study notes based on the supplied text.</p>
-      <div class="related-links"><span class="route-text " >Book-2-2 · Whose sidewalk is it? ↗</span><span class="route-text " >Book-1-2 · The cost of getting out ↗</span></div>
-  </section></div>
-    </div>
-    <nav class="page-turn" aria-label="Previous and next reading">
-      <div><span class="eyebrow">PREVIOUS READING</span><span class="route-text " >← Whose sidewalk is it?</span></div>
-      <div><span class="eyebrow">NEXT READING</span><span class="route-text " >Following our own tracks →</span></div>
-    </nav>
+    <main id="rp-book-3-2-main" data-page-hidden>
+    <section class="semester-hero"><div><h1>Page unavailable</h1>
+      <p>This part of the portfolio is currently hidden.</p>
+      <div class="cover-actions"><p>Use the site menu to return to Home.</p></div>
+    </div></section>
   </main>
     <footer class="site-footer">
     <div class="footer-grid">

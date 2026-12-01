@@ -406,6 +406,9 @@ html:has(#rp-book-7-1) {
   grid-template-columns: 1fr 1fr;
   gap: 24px;
 }
+#rp-book-7-1 .semester-grid:has(> :only-child) {
+  grid-template-columns: 1fr;
+}
 #rp-book-7-1 .semester-card {
   padding: 28px 30px;
   background: #e9ecdf;
@@ -1792,14 +1795,14 @@ html:has(#rp-book-7-1) {
     <path d="M3 4h34v38H3z" fill="none" stroke="currentColor"/>
     <path d="M9 12q6-3 11 0 5-3 11 0v22q-6-3-11 0-5-3-11 0zM20 12v22M12 18h5M23 18h5M12 23h5M23 23h5" fill="none" stroke="currentColor"/>
   </svg><span>Between<br>the Lines.</span></span>
-    <nav aria-label="Portfolio"><span class="route-text " >Home</span><span class="route-text " >First semester</span><span class="route-text " >Second semester</span></nav>
+    <nav aria-label="Portfolio"><span class="route-text " >Home</span><span class="route-text " >First semester</span></nav>
     <div class="edition">A GRADE 12 READING PORTFOLIO<br>12E4 · 2026—2027</div>
   </header>
     <main id="rp-book-7-1-main">
     <div class="breadcrumb"><span class="route-text " >Home</span><span>/</span><span class="route-text " >First semester</span><span>/</span><span>Book-7-1</span></div>
     <header class="reading-hero">
     <div>
-      <span class="eyebrow">READING 07 / 15 &nbsp; · &nbsp; Food systems</span>
+      <span class="eyebrow">READING 07 / 8 &nbsp; · &nbsp; Food systems</span>
       <h1>Genetically Modified Salmon: Food or &#39;Frankenfish&#39;?</h1>
       <p class="byline">Monique Conrod &nbsp; / &nbsp; 2014 &nbsp; / &nbsp; Science &amp; policy reporting</p>
       <p class="hero-question">What counts as enough evidence when a food technology is contested?</p>

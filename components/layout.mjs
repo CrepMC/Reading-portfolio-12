@@ -3,6 +3,7 @@ import { footer, footerStyles } from "./footer.mjs";
 import { header } from "./header.mjs";
 import { esc } from "./markup.mjs";
 import { disclosureStyles, enhanceDisclosures } from "./disclosure.mjs";
+import { visibleReadings } from "../tools/readings.mjs";
 
 const theme = fs.readFileSync(new URL("./theme.css", import.meta.url), "utf8");
 const runtime = fs.readFileSync(
@@ -28,15 +29,16 @@ export function renderPage(page, embed) {
     return `<style>\n${style}\n</style>\n${content}\n<script>\n${script}</script>\n`;
 
   const description =
+    page.hidden ? "This part of the reading portfolio is currently hidden." :
     page.reading?.question ||
-    "An interactive Grade 12 reading portfolio with 15 readings, two semester collections and written reflections.";
+    `An interactive Grade 12 reading portfolio with ${visibleReadings.length} readings and written reflections.`;
   return `<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="${esc(description)}">
-<title>${esc(page.title)}</title>
+${page.hidden ? '<meta name="robots" content="noindex">\n' : ""}<title>${esc(page.title)}</title>
 <style>
 html, body { margin: 0; padding: 0; }
 html { background: #f7f4ed; }

@@ -1,10 +1,11 @@
 import path from "node:path";
+import { isSemesterVisible } from "./visibility.mjs";
 
 export const navigation = [
   ["Home", "index.html"],
-  ["First semester", "First semester/index.html"],
-  ["Second semester", "Second semester/index.html"],
-];
+  ["First semester", "First semester/index.html", 1],
+  ["Second semester", "Second semester/index.html", 2],
+].filter(([, , semester]) => !semester || isSemesterVisible(semester));
 
 export function route(ctx, target, label, attrs = "") {
   if (ctx.embed) {

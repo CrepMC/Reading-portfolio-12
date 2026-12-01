@@ -1,4 +1,4 @@
-import { readings } from "../tools/readings.mjs";
+import { visibleReadings } from "../tools/readings.mjs";
 import { lab } from "../tools/labs.mjs";
 import { artwork } from "./art.mjs";
 import { esc, pad } from "./markup.mjs";
@@ -18,7 +18,7 @@ function readingHero(reading) {
     : "";
   return `<header class="reading-hero">
     <div>
-      <span class="eyebrow">READING ${pad(reading.number)} / 15 &nbsp; · &nbsp; ${esc(reading.theme)}</span>
+      <span class="eyebrow">READING ${pad(reading.number)} / ${visibleReadings.length} &nbsp; · &nbsp; ${esc(reading.theme)}</span>
       <h1>${esc(reading.title)}</h1>
       <p class="byline">${esc(reading.author)} &nbsp; / &nbsp; ${reading.year} &nbsp; / &nbsp; ${esc(reading.genre)}</p>
       <p class="hero-question">${esc(reading.question)}</p>${sourceAlert ? `\n      ${sourceAlert}` : ""}
@@ -50,8 +50,9 @@ function readingContents(ctx, reading) {
     )
     .join("");
   const related = reading.related
+    .filter((id) => visibleReadings.some((item) => item.id === id))
     .map((id) => {
-      const other = readings.find((item) => item.id === id);
+      const other = visibleReadings.find((item) => item.id === id);
       return route(ctx, other.path, `${id} · ${esc(other.short)} ↗`);
     })
     .join("");
@@ -108,8 +109,9 @@ export function readingPage(ctx, reading) {
     .join("");
   const semester =
     reading.semester === 1 ? "First semester" : "Second semester";
-  const earlier = readings[reading.number - 2];
-  const later = readings[reading.number];
+  const position = visibleReadings.indexOf(reading);
+  const earlier = visibleReadings[position - 1];
+  const later = visibleReadings[position + 1];
 
   return `<main id="${ctx.root}-main">
     <div class="breadcrumb">${route(ctx, "index.html", "Home")}<span>/</span>${route(ctx, `${semester}/index.html`, semester)}<span>/</span><span>${reading.id}</span></div>

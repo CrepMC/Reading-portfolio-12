@@ -75,7 +75,7 @@ await page.screenshot({ path: path.join(screenshots, "reading-lab.png") });
 await page.setViewportSize({ width: 360, height: 900 });
 await page.goto(`${base}/`);
 await page.screenshot({ path: path.join(screenshots, "home-mobile-top.png") });
-await page.goto(`${base}/Second%20semester/Book-7-2/index.html`);
+await page.goto(`${base}/First%20semester/Book-8-1/index.html`);
 await page.screenshot({
   path: path.join(screenshots, "reading-mobile-top.png"),
 });

@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-11-20T15:23:07.980Z",
+  "checkedAt": "2026-12-01T12:58:36.402Z",
   "standard": "Automated axe WCAG 2.0/2.1 A and AA checks",
   "pages": [
     {
       "path": "index.html",
-      "passedRules": 28,
+      "passedRules": 27,
       "violations": 0,
       "incompleteRules": [
         "color-contrast",
@@ -13,7 +13,7 @@
     },
     {
       "path": "Home/index.html",
-      "passedRules": 28,
+      "passedRules": 27,
       "violations": 0,
       "incompleteRules": [
         "color-contrast",
@@ -31,12 +31,9 @@
     },
     {
       "path": "Second semester/index.html",
-      "passedRules": 24,
+      "passedRules": 17,
       "violations": 0,
-      "incompleteRules": [
-        "color-contrast",
-        "label-content-name-mismatch"
-      ]
+      "incompleteRules": []
     },
     {
       "path": "First semester/Book-1-1/index.html",
@@ -90,47 +87,43 @@
     },
     {
       "path": "Second semester/Book-1-2/index.html",
-      "passedRules": 27,
+      "passedRules": 17,
       "violations": 0,
       "incompleteRules": []
     },
     {
       "path": "Second semester/Book-2-2/index.html",
-      "passedRules": 26,
+      "passedRules": 17,
       "violations": 0,
       "incompleteRules": []
     },
     {
       "path": "Second semester/Book-3-2/index.html",
-      "passedRules": 26,
+      "passedRules": 17,
       "violations": 0,
-      "incompleteRules": [
-        "color-contrast"
-      ]
+      "incompleteRules": []
     },
     {
       "path": "Second semester/Book-4-2/index.html",
-      "passedRules": 28,
+      "passedRules": 17,
       "violations": 0,
-      "incompleteRules": [
-        "color-contrast"
-      ]
+      "incompleteRules": []
     },
     {
       "path": "Second semester/Book-5-2/index.html",
-      "passedRules": 26,
+      "passedRules": 17,
       "violations": 0,
       "incompleteRules": []
     },
     {
       "path": "Second semester/Book-6-2/index.html",
-      "passedRules": 26,
+      "passedRules": 17,
       "violations": 0,
       "incompleteRules": []
     },
     {
       "path": "Second semester/Book-7-2/index.html",
-      "passedRules": 26,
+      "passedRules": 17,
       "violations": 0,
       "incompleteRules": []
     }

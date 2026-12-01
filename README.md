@@ -4,10 +4,14 @@ Portfolio tiếng Anh cho Grade 12, lớp 12E4, năm học 2026–2027. Thiết 
 
 Mở [index.html](index.html) ở gốc để xem website. Có **19 file HTML hoàn chỉnh và 18 file `embed.txt`**. Trang chủ ở gốc dùng để mở trực tiếp và làm trang vào cho GitHub Pages. Thư mục `Home/` giữ cặp HTML và embed tương ứng với trang Home trên Google Sites.
 
+Hiện website hiển thị **8 bài thuộc First semester**. Second semester và 7 bài của học kỳ này đã được ẩn khỏi menu, trang chủ, tìm kiếm, bộ lọc và các liên kết chuyển bài. Các URL cũ hiển thị **Page unavailable** và có chỉ thị `noindex`. Nội dung đầy đủ vẫn nằm trong các file nguồn để bật lại sau.
+
+Để hiện lại học kỳ II, xóa số `2` khỏi `hiddenSemesters` trong `components/visibility.mjs`, rồi chạy `node tools/build.mjs` và đẩy bản cập nhật lên GitHub.
+
 ## Sử dụng trên máy
 
 1. Mở `index.html` ở gốc bằng trình duyệt, kể cả khi không có mạng.
-2. Chọn học kỳ hoặc tìm theo tiêu đề, tác giả, chủ đề. Các bộ lọc kết hợp với nhau; tìm `tet` cũng tìm được `Tết`.
+2. Tìm theo tiêu đề, tác giả hoặc chủ đề trong các bài đang hiển thị. Có thể kết hợp tìm kiếm với bộ lọc chủ đề.
 3. Trong từng bài, dùng mục lục để đến phần tóm tắt, phân tích, hoạt động, từ vựng, reflection viết sẵn và nguồn.
 
 Nếu muốn xem bằng HTTP trong thư mục dự án:
@@ -38,7 +42,7 @@ New-Item -ItemType Directory -Force -Path assets/image, assets/favicon, assets/j
 
 Theo [hướng dẫn chính thức của Google Sites](https://support.google.com/sites/answer/90569?hl=en), có thể nhúng HTML/CSS/JavaScript qua **Insert → Embed → Embed code**, hoặc **Pages → Add → Full page embed → Embed code**. Sau khi thêm code, chọn **Next → Insert**, xem trước rồi Publish khi sẵn sàng.
 
-1. Tạo các trang native `Home`, `First semester`, `Second semester`. Tạo các trang con `Book-*-1` hoặc `Book-*-2` theo bảng dưới.
+1. Hiển thị các trang native `Home`, `First semester` và 8 trang con `Book-*-1`. Các fragment của Second semester hiện hiển thị thông báo tạm ẩn.
 2. Mở đúng `embed.txt` bằng trình soạn thảo văn bản, sao chép **toàn bộ nội dung thô**. Không thêm Markdown code fences.
 3. Dán vào **Embed code** của trang tương ứng. Ưu tiên full-page embed cho bài dài; điều chỉnh chiều cao nếu dùng vùng nhúng thông thường.
 4. Xem trước trên máy tính và điện thoại. Dùng menu native của Google Sites để chuyển bài; kiểm tra quyền xem của giáo viên/lớp trước khi Publish.
@@ -51,9 +55,11 @@ Bản này **chưa được đăng hoặc thử trên Google Sites thực tế**
 
 Mỗi thư mục dưới đây có đúng hai file: **`index.html`** để mở độc lập và **`embed.txt`** để dán vào Google Sites.
 
+Bảng liệt kê đầy đủ các đường dẫn đã tạo. Những đường dẫn thuộc Second semester hiện dùng trang thông báo tạm ẩn.
+
 | Trang Google Sites         | Thư mục                     | Nội dung                                                              |
 | -------------------------- | --------------------------- | --------------------------------------------------------------------- |
-| Home                       | `Home/`                     | Bìa, hai bộ sưu tập, tìm kiếm và bộ lọc toàn bộ 15 bài                |
+| Home                       | `Home/`                     | Bìa, bộ sưu tập học kỳ I, tìm kiếm và bộ lọc 8 bài đang hiển thị       |
 | First semester             | `First semester/`           | 8 bài, tìm kiếm và so sánh liên văn bản                               |
 | First semester → Book-1-1  | `First semester/Book-1-1/`  | Playing Teen Sports May Protect From Some Damages of Childhood Trauma |
 | First semester → Book-2-1  | `First semester/Book-2-1/`  | The Pros and Cons of Youth Sports Aren't Only Physical                |
@@ -116,6 +122,7 @@ Không chỉnh riêng `index.html` và `embed.txt`: chúng được sinh từ c�
 - Sửa đầu trang trong `components/header.mjs` và chân trang trong `components/footer.mjs`. `components/layout.mjs` ghép chúng vào mỗi trang.
 - Danh mục dùng `components/library.mjs`. Các trang bài đọc dùng `components/reading-page.mjs`.
 - Giao diện và hành vi dùng chung nằm trong `components/theme.css` và `components/runtime.js`.
+- `components/visibility.mjs` điều khiển học kỳ nào được hiển thị. Danh mục, menu, liên kết, thống kê và các trang xuất ra cùng dùng cấu hình này.
 - `components/disclosure.mjs` quản lý các phần Expand/Collapse. Hiệu ứng mở và đóng kéo dài 280ms, áp dụng cho flashcard, phần giải thích và so sánh ở trang học kỳ. Chế độ giảm chuyển động mở và đóng ngay lập tức.
 - Chạy `tools/build.mjs` để tạo lại 19 file HTML và 18 fragment.
 
@@ -127,12 +134,13 @@ Build dùng Node.js, nhưng các trang kết quả không cần Node, package, f
 
 ## Kiểm thử đã thực hiện
 
-Chạy lại ngày **20/11/2026**, bằng Chromium từ Google Chrome cài trên máy. Bộ kiểm tra chức năng đạt **1.624 kiểm tra**, bao gồm hiệu ứng mở/đóng, bấm liên tục, thao tác bàn phím, đổi kích thước màn hình và chế độ giảm chuyển động. Kết quả chi tiết nằm trong `tools/test-results.json` và `tools/accessibility-results.json`.
+Chạy lại ngày **01/12/2026**, bằng Chromium từ Google Chrome cài trên máy. Các kiểm tra gồm ẩn học kỳ II, liên kết, tìm kiếm, hiệu ứng mở/đóng, thao tác bàn phím, đổi kích thước màn hình và chế độ giảm chuyển động. Kết quả chi tiết nằm trong `tools/test-results.json` và `tools/accessibility-results.json`.
 
 - Đã kiểm tra cú pháp, liên kết và nội dung của 18 cặp HTML/embed. Trang chủ ở gốc mở được khi offline, tìm được bài và chuyển trang qua đường dẫn dự án `/Reading-portfolio-12/` trên máy.
 - **57 lượt kiểm tra bố cục** cho 19 trang ở chiều rộng 1440, 768 và 360px. Không phát hiện tràn ngang, lỗi JavaScript hoặc yêu cầu tải asset bên ngoài.
-- Kiểm tra tìm kiếm/bộ lọc kết hợp, kết quả rỗng, tìm Tết không dấu và hai trang học kỳ.
-- Kiểm tra 15 reflection, liên kết ở footer, các bộ từ vựng và các hoạt động tương tác của từng bài.
+- Kiểm tra tìm kiếm và bộ lọc kết hợp, kết quả rỗng, thống kê 8 bài và việc loại bài học kỳ II khỏi kết quả tìm kiếm.
+- Kiểm tra các reflection, liên kết, bộ từ vựng và hoạt động của 8 bài học kỳ I.
+- Kiểm tra 8 URL của học kỳ II, gồm trang học kỳ và 7 bài đọc, hiển thị thông báo tạm ẩn và không xuất nội dung bài đọc.
 - Mở đủ 18 trang bằng `file://`; kiểm tra chuyển trang qua đường dẫn chứa khoảng trắng.
 - Nhúng cả 18 fragment vào iframe sandbox để kiểm tra reflection, footer và trạng thái của trang chứa iframe.
 - Khi tắt JavaScript, tóm tắt, reflection, giải thích và thẻ từ vựng vẫn đọc được.

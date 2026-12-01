@@ -1,5 +1,7 @@
 // Original study notes based only on the supplied reading compilation.
 // The source compilation is intentionally not included in this project.
+import { isSemesterVisible } from "../components/visibility.mjs";
+
 export const readings = [
   {
     id: "Book-1-1",
@@ -937,3 +939,7 @@ readings.forEach((reading, i) => {
   reading.semester = i < 8 ? 1 : 2;
   reading.path = `${i < 8 ? "First" : "Second"} semester/${reading.id}/index.html`;
 });
+
+export const visibleReadings = readings.filter((reading) =>
+  isSemesterVisible(reading.semester),
+);

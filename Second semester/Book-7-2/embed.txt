@@ -406,6 +406,9 @@ html:has(#rp-book-7-2) {
   grid-template-columns: 1fr 1fr;
   gap: 24px;
 }
+#rp-book-7-2 .semester-grid:has(> :only-child) {
+  grid-template-columns: 1fr;
+}
 #rp-book-7-2 .semester-card {
   padding: 28px 30px;
   background: #e9ecdf;
@@ -1784,7 +1787,7 @@ html:has(#rp-book-7-2) {
 }
 
 </style>
-<div id="rp-book-7-2" data-page="Book-7-2" style="--accent:#a24636">
+<div id="rp-book-7-2" data-page="Book-7-2">
   <div class="shell">
     <a class="skip-link" href="#rp-book-7-2-main">Skip to content</a>
   <header class="masthead">
@@ -1792,87 +1795,14 @@ html:has(#rp-book-7-2) {
     <path d="M3 4h34v38H3z" fill="none" stroke="currentColor"/>
     <path d="M9 12q6-3 11 0 5-3 11 0v22q-6-3-11 0-5-3-11 0zM20 12v22M12 18h5M23 18h5M12 23h5M23 23h5" fill="none" stroke="currentColor"/>
   </svg><span>Between<br>the Lines.</span></span>
-    <nav aria-label="Portfolio"><span class="route-text " >Home</span><span class="route-text " >First semester</span><span class="route-text " >Second semester</span></nav>
+    <nav aria-label="Portfolio"><span class="route-text " >Home</span><span class="route-text " >First semester</span></nav>
     <div class="edition">A GRADE 12 READING PORTFOLIO<br>12E4 · 2026—2027</div>
   </header>
-    <main id="rp-book-7-2-main">
-    <div class="breadcrumb"><span class="route-text " >Home</span><span>/</span><span class="route-text " >Second semester</span><span>/</span><span>Book-7-2</span></div>
-    <header class="reading-hero">
-    <div>
-      <span class="eyebrow">READING 15 / 15 &nbsp; · &nbsp; Travel &amp; belonging</span>
-      <h1>Tết: Celebrating the New Year</h1>
-      <p class="byline">Christine Graf &nbsp; / &nbsp; 2012 &nbsp; / &nbsp; Cultural informational text</p>
-      <p class="hero-question">How do symbols and rituals turn a new year into a shared beginning?</p>
-    </div>
-    <figure class="hero-visual">
-      <div class="visual-header"><span>BETWEEN THE LINES</span><span>15</span></div>
-      <svg class="motif" viewBox="0 0 420 360" role="img" aria-label="Illustrative motif for Welcoming a new beginning"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M85 307q-16-153 79-252M109 172q86 17 174-65M101 217q88 31 194-9"/><path d="M257 124v60M294 217v62"/><rect x="236" y="153" width="42" height="58" fill="var(--paper)"/><rect x="274" y="264" width="42" height="58" fill="var(--paper)"/><path d="M245 164l12 15 12-15M283 275l12 15 12-15"/><g transform="translate(123 101)"><ellipse cy="-9" rx="5" ry="9" transform="rotate(0)" fill="var(--paper)"/><ellipse cy="-9" rx="5" ry="9" transform="rotate(72)" fill="var(--paper)"/><ellipse cy="-9" rx="5" ry="9" transform="rotate(144)" fill="var(--paper)"/><ellipse cy="-9" rx="5" ry="9" transform="rotate(216)" fill="var(--paper)"/><ellipse cy="-9" rx="5" ry="9" transform="rotate(288)" fill="var(--paper)"/><circle r="3" fill="currentColor"/></g><g transform="translate(156 137)"><ellipse cy="-9" rx="5" ry="9" transform="rotate(0)" fill="var(--paper)"/><ellipse cy="-9" rx="5" ry="9" transform="rotate(72)" fill="var(--paper)"/><ellipse cy="-9" rx="5" ry="9" transform="rotate(144)" fill="var(--paper)"/><ellipse cy="-9" rx="5" ry="9" transform="rotate(216)" fill="var(--paper)"/><ellipse cy="-9" rx="5" ry="9" transform="rotate(288)" fill="var(--paper)"/><circle r="3" fill="currentColor"/></g><g transform="translate(195 143)"><ellipse cy="-9" rx="5" ry="9" transform="rotate(0)" fill="var(--paper)"/><ellipse cy="-9" rx="5" ry="9" transform="rotate(72)" fill="var(--paper)"/><ellipse cy="-9" rx="5" ry="9" transform="rotate(144)" fill="var(--paper)"/><ellipse cy="-9" rx="5" ry="9" transform="rotate(216)" fill="var(--paper)"/><ellipse cy="-9" rx="5" ry="9" transform="rotate(288)" fill="var(--paper)"/><circle r="3" fill="currentColor"/></g><g transform="translate(235 230)"><ellipse cy="-9" rx="5" ry="9" transform="rotate(0)" fill="var(--paper)"/><ellipse cy="-9" rx="5" ry="9" transform="rotate(72)" fill="var(--paper)"/><ellipse cy="-9" rx="5" ry="9" transform="rotate(144)" fill="var(--paper)"/><ellipse cy="-9" rx="5" ry="9" transform="rotate(216)" fill="var(--paper)"/><ellipse cy="-9" rx="5" ry="9" transform="rotate(288)" fill="var(--paper)"/><circle r="3" fill="currentColor"/></g><g transform="translate(133 236)"><ellipse cy="-9" rx="5" ry="9" transform="rotate(0)" fill="var(--paper)"/><ellipse cy="-9" rx="5" ry="9" transform="rotate(72)" fill="var(--paper)"/><ellipse cy="-9" rx="5" ry="9" transform="rotate(144)" fill="var(--paper)"/><ellipse cy="-9" rx="5" ry="9" transform="rotate(216)" fill="var(--paper)"/><ellipse cy="-9" rx="5" ry="9" transform="rotate(288)" fill="var(--paper)"/><circle r="3" fill="currentColor"/></g><g transform="translate(296 103)"><ellipse cy="-9" rx="5" ry="9" transform="rotate(0)" fill="var(--paper)"/><ellipse cy="-9" rx="5" ry="9" transform="rotate(72)" fill="var(--paper)"/><ellipse cy="-9" rx="5" ry="9" transform="rotate(144)" fill="var(--paper)"/><ellipse cy="-9" rx="5" ry="9" transform="rotate(216)" fill="var(--paper)"/><ellipse cy="-9" rx="5" ry="9" transform="rotate(288)" fill="var(--paper)"/><circle r="3" fill="currentColor"/></g></g></svg>
-      <figcaption>Welcoming a new beginning<small>AN ILLUSTRATIVE READING MOTIF</small></figcaption>
-    </figure>
-  </header>
-    <div class="reading-layout">
-      <nav class="contents" aria-label="On this reading page"><span class="eyebrow">CONTENTS</span><a href="#rp-book-7-2-summary"><span>01</span>What I read</a><a href="#rp-book-7-2-evidence"><span>02</span>Evidence &amp; analysis</a><a href="#rp-book-7-2-lab"><span>03</span>Explore the idea</a><a href="#rp-book-7-2-vocabulary"><span>04</span>Words to keep</a><a href="#rp-book-7-2-reflection"><span>05</span>My response</a><a href="#rp-book-7-2-source"><span>06</span>Source &amp; connections</a></nav>
-      <div class="reading-body"><section class="reading-section" id="rp-book-7-2-summary" aria-labelledby="rp-book-7-2-summary-title">
-    <div class="section-title"><span>01</span><h2 id="rp-book-7-2-summary-title">What I read</h2></div>
-    <p class="summary-text">Graf presents Tết through preparations, symbolic objects and beliefs about good fortune. The text describes cleaning, settling disputes and gathering with family, then explains the Kitchen Gods, protective bamboo poles and the significance of red. Gifts of lucky money and ideas about first visitors connect everyday actions with hopes for the coming year. A sequence from preparation to celebration gives the customs a shared organizing pattern of renewal. These are the customs as represented in the supplied 2012 text. Its broad statements and some food or legend details should not be treated as a universal account of every Vietnamese family’s practices.</p>
-      <aside class="reading-focus"><span class="eyebrow">READING FOCUS</span><p>Identify beliefs about luck and protection. In Graf’s account, red, cây nêu, first visitors and avoiding sweeping during Tết all connect actions or objects to hopes for the year.</p></aside>
-  </section><section class="reading-section" id="rp-book-7-2-evidence" aria-labelledby="rp-book-7-2-evidence-title">
-    <div class="section-title"><span>02</span><h2 id="rp-book-7-2-evidence-title">Evidence &amp; analysis</h2></div>
-    <article class="evidence-item">
-    <span class="label-word">CLAIM</span><h3>Preparation makes renewal practical and symbolic.</h3>
-    <p><span class="label-word">EVIDENCE · PARAPHRASED</span>The opening customs include cleaning homes, paying debts and settling disputes.</p>
-    <p class="explain"><span class="label-word">WHY IT MATTERS</span>Physical and social changes prepare a fresh beginning, linking personal actions with a shared holiday.</p>
-  </article><article class="evidence-item">
-    <span class="label-word">CLAIM</span><h3>Objects express ideas about protection and fortune.</h3>
-    <p><span class="label-word">EVIDENCE · PARAPHRASED</span>The article explains red decorations, bamboo poles and lucky-money envelopes.</p>
-    <p class="explain"><span class="label-word">WHY IT MATTERS</span>Explaining symbols helps readers see a meaning beyond appearance or the gift’s monetary value.</p>
-  </article><article class="evidence-item">
-    <span class="label-word">CLAIM</span><h3>Chronological order unifies many customs.</h3>
-    <p><span class="label-word">EVIDENCE · PARAPHRASED</span>The text moves from preparations to the holiday’s beginning, visits and celebrations.</p>
-    <p class="explain"><span class="label-word">WHY IT MATTERS</span>The sequence makes a varied set of beliefs easier to follow. The cultural account still needs to be read as one author’s representation.</p>
-  </article>
-  </section><section class="reading-section" id="rp-book-7-2-lab" aria-labelledby="rp-book-7-2-lab-title">
-    <div class="section-title"><span>03</span><h2 id="rp-book-7-2-lab-title">Explore the idea</h2></div>
-    <div class="lab">
-      <span class="eyebrow">Customs timeline</span><h3>A season of preparation and renewal</h3><div class="explorer" data-explorer="Tết timeline">
-    <div class="choice-strip enhanced-only" role="group" aria-label="Explore Tết timeline"><button type="button" data-choice="0" aria-pressed="true">01 · Prepare</button><button type="button" data-choice="1" aria-pressed="false">02 · Welcome</button><button type="button" data-choice="2" aria-pressed="false">03 · Celebrate</button></div>
-    <div class="panels"><article class="lab-panel" data-panel="0">
-    <span class="eyebrow">Perspective 01</span><h3>01 · Prepare</h3><p>Graf describes cleaning, new clothes, settling debts and disagreements, and preparing food. Flowers and fruit trees are connected with welcoming good spirits and hopes for fruitfulness.</p><details class="evidence-note"><summary>Kitchen Gods &amp; cây nêu</summary><p>In the text’s account, the Kitchen Gods depart before Tết and return at the holiday. Decorated bamboo poles are described as protection while they are away. Red is associated with luck and happiness.</p></details>
-  </article><article class="lab-panel" data-panel="1">
-    <span class="eyebrow">Perspective 02</span><h3>02 · Welcome</h3><p>The article describes families gathering and sounds marking the beginning of the holiday. Beliefs about the first visitor connect the arrival of a person with hopes for the year.</p><details class="evidence-note"><summary>Why avoid sweeping?</summary><p>Graf describes a belief that sweeping during Tết could sweep away good fortune. This explains the symbolic contrast between cleaning before the holiday and avoiding it during the celebration.</p></details>
-  </article><article class="lab-panel" data-panel="2">
-    <span class="eyebrow">Perspective 03</span><h3>03 · Celebrate</h3><p>Lucky-money envelopes, visits and festive performances are described as expressions of hope, connection and prosperity.</p><details class="evidence-note"><summary>Read cultural scope carefully</summary><p>These customs are presented as Graf’s 2012 account. Families and communities may differ. The activity avoids repeating disputed recipe and origin-story details from the source as established facts.</p></details>
-  </article></div>
-    <p class="sr-only" data-explorer-status aria-live="polite"></p>
-  </div><p class="caption">A sequence of customs from the reading, not a calendar for a specific year or a universal account of Vietnamese practice.</p>
-      <noscript><p class="caption">Interactive controls need JavaScript. All explanations and reference keys remain available on this page.</p></noscript>
-    </div>
-  </section><section class="reading-section" id="rp-book-7-2-vocabulary" aria-labelledby="rp-book-7-2-vocabulary-title">
-    <div class="section-title"><span>04</span><h2 id="rp-book-7-2-vocabulary-title">Words to keep</h2></div>
-    <p class="section-intro">Open a word to reveal its meaning and an original example. Each word appears in the supplied reading.</p>
-      <div class="vocab-grid"><details class="vocab-card">
-    <summary>disputes</summary><p>Arguments or disagreements.</p><p class="example">Settling disputes is part of the preparation described.</p>
-  </details><details class="vocab-card">
-    <summary>merchandise</summary><p>Goods offered for sale.</p><p class="example">Markets fill with holiday merchandise.</p>
-  </details><details class="vocab-card">
-    <summary>symbolize</summary><p>Represent an idea or meaning.</p><p class="example">Red decorations symbolize luck in the article’s account.</p>
-  </details><details class="vocab-card">
-    <summary>prosperity</summary><p>Success and material wellbeing.</p><p class="example">The celebration expresses hopes for prosperity in the coming year.</p>
-  </details></div>
-  </section><section class="reading-section" id="rp-book-7-2-reflection" aria-labelledby="rp-book-7-2-reflection-title">
-    <div class="section-title"><span>05</span><h2 id="rp-book-7-2-reflection-title">My response</h2></div>
-    <div class="written-response"><p>I would introduce a Tết custom through the meaning Graf gives it and then leave room for family differences. For example, the article describes the first visitor of the new year as a sign of how the year might go. That detail helps explain why the timing of a visit can matter. Accounts from families in different regions or generations could show how some people observe the custom closely, how others adapt it and what meanings they attach to it today.</p></div>
-  </section><section class="reading-section" id="rp-book-7-2-source" aria-labelledby="rp-book-7-2-source-title">
-    <div class="section-title"><span>06</span><h2 id="rp-book-7-2-source-title">Source &amp; connections</h2></div>
-    <p class="source-copy">Christine Graf, Faces, 2012. © Cricket Media, Inc.; reproduced by permission in the supplied compilation. Cricket Media prohibits commercial use or distribution without permission. This page avoids reproducing the article and does not endorse its disputed food or legend details.</p>
-      <p class="source-copy">Summaries, analysis, examples and reflections are original study notes based on the supplied text.</p>
-      <div class="related-links"><span class="route-text " >Book-5-2 · The geography of belonging ↗</span><span class="route-text " >Book-6-2 · A tradition of her own ↗</span></div>
-  </section></div>
-    </div>
-    <nav class="page-turn" aria-label="Previous and next reading">
-      <div><span class="eyebrow">PREVIOUS READING</span><span class="route-text " >← A tradition of her own</span></div>
-      <div><span class="eyebrow">BACK TO THE INDEX</span><span class="route-text " >All readings →</span></div>
-    </nav>
+    <main id="rp-book-7-2-main" data-page-hidden>
+    <section class="semester-hero"><div><h1>Page unavailable</h1>
+      <p>This part of the portfolio is currently hidden.</p>
+      <div class="cover-actions"><p>Use the site menu to return to Home.</p></div>
+    </div></section>
   </main>
     <footer class="site-footer">
     <div class="footer-grid">
