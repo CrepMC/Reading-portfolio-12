@@ -74,8 +74,8 @@ function home(ctx) {
 
 function hiddenPage(ctx) {
   return `<main id="${ctx.root}-main" data-page-hidden>
-    <section class="semester-hero"><div><h1>Page unavailable</h1>
-      <p>This part of the portfolio is currently hidden.</p>
+    <section class="semester-hero"><div><h1>Coming Soon...</h1>
+      <p>The second semester collection will be available here soon.</p>
       <div class="cover-actions">${ctx.embed
         ? "<p>Use the site menu to return to Home.</p>"
         : route(ctx, "index.html", "Return to the reading index ↗", 'class="cta"')}</div>
@@ -118,7 +118,7 @@ const pages = [
 const outputRoot = fileURLToPath(new URL("../", import.meta.url));
 for (const page of pages) {
   const renderedPage = page.semester && !isSemesterVisible(page.semester)
-    ? { ...page, hidden: true, reading: undefined, title: "Page unavailable — Between the Lines", render: hiddenPage }
+    ? { ...page, hidden: true, reading: undefined, title: "Coming Soon... — Between the Lines", render: hiddenPage }
     : page;
   const destination = path.join(outputRoot, page.path);
   fs.mkdirSync(path.dirname(destination), { recursive: true });

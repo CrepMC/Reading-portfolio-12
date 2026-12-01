@@ -77,7 +77,8 @@ for (const file of pages) {
     check(!tree.some(node => attr(node, "data-semester") === "2" || attr(node, "data-filter-semester") === "2"), `${file}: no hidden semester in catalog or filters`);
     check(getClass(tree, "written-response").length === (hidden ? 0 : file.includes("Book-") ? 1 : 0), `${file}: hidden reading content is omitted`);
     if (hidden) {
-      check(tree.some(node => attr(node, "data-page-hidden") !== undefined), `${file}: hidden route has an unavailable page`);
+      check(tree.some(node => attr(node, "data-page-hidden") !== undefined), `${file}: hidden route has a coming-soon page`);
+      check(tree.some(node => node.tagName === "h1" && textContent(node) === "Coming Soon..."), `${file}: coming-soon heading`);
       check(!tree.some(node => ["summary-text", "evidence-item", "vocab-card"].some(name => (attr(node, "class") || "").split(" ").includes(name))), `${file}: hidden route has no article content`);
     }
   }
@@ -437,10 +438,10 @@ results.checks.push(
 
 for (const file of pages.filter(file => file.startsWith("Second semester/"))) {
   await page.goto(`${base}/${file.split("/").map(encodeURIComponent).join("/")}`);
-  check(await page.locator("[data-page-hidden]").isVisible(), `${file}: direct URL shows an unavailable page`);
+  check(await page.locator("[data-page-hidden]").isVisible(), `${file}: direct URL shows a coming-soon page`);
   check(await page.locator(".summary-text, .lab, .written-response, .vocab-card").count() === 0, `${file}: direct URL hides all reading sections`);
 }
-results.checks.push("All eight hidden semester routes show unavailable pages with no article content");
+results.checks.push("All eight hidden semester routes show coming-soon pages with no article content");
 
 // Animation regressions: reversals must finish in the last requested state.
 await page.goto(`${base}/First%20semester/Book-1-1/index.html`);

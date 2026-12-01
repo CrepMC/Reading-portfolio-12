@@ -29,7 +29,7 @@ export function renderPage(page, embed) {
     return `<style>\n${style}\n</style>\n${content}\n<script>\n${script}</script>\n`;
 
   const description =
-    page.hidden ? "This part of the reading portfolio is currently hidden." :
+    page.hidden ? "The second semester reading collection is coming soon." :
     page.reading?.question ||
     `An interactive Grade 12 reading portfolio with ${visibleReadings.length} readings and written reflections.`;
   return `<!doctype html>

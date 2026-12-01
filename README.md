@@ -4,7 +4,7 @@ Portfolio tiếng Anh cho Grade 12, lớp 12E4, năm học 2026–2027. Thiết 
 
 Mở [index.html](index.html) ở gốc để xem website. Có **19 file HTML hoàn chỉnh và 18 file `embed.txt`**. Trang chủ ở gốc dùng để mở trực tiếp và làm trang vào cho GitHub Pages. Thư mục `Home/` giữ cặp HTML và embed tương ứng với trang Home trên Google Sites.
 
-Hiện website hiển thị **8 bài thuộc First semester**. Second semester và 7 bài của học kỳ này đã được ẩn khỏi menu, trang chủ, tìm kiếm, bộ lọc và các liên kết chuyển bài. Các URL cũ hiển thị **Page unavailable** và có chỉ thị `noindex`. Nội dung đầy đủ vẫn nằm trong các file nguồn để bật lại sau.
+Hiện website hiển thị **8 bài thuộc First semester**. Second semester và 7 bài của học kỳ này đã được ẩn khỏi menu, trang chủ, tìm kiếm, bộ lọc và các liên kết chuyển bài. Các URL cũ hiển thị **Coming Soon...** và có chỉ thị `noindex`. Nội dung đầy đủ vẫn nằm trong các file nguồn để bật lại sau.
 
 Để hiện lại học kỳ II, xóa số `2` khỏi `hiddenSemesters` trong `components/visibility.mjs`, rồi chạy `node tools/build.mjs` và đẩy bản cập nhật lên GitHub.
 

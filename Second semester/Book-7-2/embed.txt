@@ -1799,8 +1799,8 @@ html:has(#rp-book-7-2) {
     <div class="edition">A GRADE 12 READING PORTFOLIO<br>12E4 · 2026—2027</div>
   </header>
     <main id="rp-book-7-2-main" data-page-hidden>
-    <section class="semester-hero"><div><h1>Page unavailable</h1>
-      <p>This part of the portfolio is currently hidden.</p>
+    <section class="semester-hero"><div><h1>Coming Soon...</h1>
+      <p>The second semester collection will be available here soon.</p>
       <div class="cover-actions"><p>Use the site menu to return to Home.</p></div>
     </div></section>
   </main>
